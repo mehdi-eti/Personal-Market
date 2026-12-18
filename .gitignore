@@ -1,0 +1,18 @@
+node_modules/
+.next/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local financial data, backups, and secrets
+data/
+*.key
+*.secret
+
+# Generated artifacts and packaged executables
+dist/
+release/
+*.nfek
+*.tsbuildinfo
