@@ -1,0 +1,6 @@
+{
+  "name": "حساب‌یار شخصی",
+  "description": "مدیریت دارایی، اقساط، چک‌ها و گزارش سود و زیان با دیتابیس محلی SQLite",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

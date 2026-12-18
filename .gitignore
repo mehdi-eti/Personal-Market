@@ -16,3 +16,4 @@ dist/
 release/
 *.nfek
 *.tsbuildinfo
+sign.pub

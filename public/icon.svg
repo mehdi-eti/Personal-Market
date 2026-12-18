@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" stroke="#1e293b" stroke-width="6"/>
+  <!-- Wallet card body -->
+  <rect x="116" y="152" width="280" height="208" rx="34" fill="#134e4a" fill-opacity="0.35" stroke="url(#accent)" stroke-width="18"/>
+  <!-- Top flap accent -->
+  <path d="M148 152V132C148 117.641 159.641 106 174 106H332C346.359 106 358 117.641 358 132V152" stroke="#5eead4" stroke-width="16" stroke-linecap="round"/>
+  <!-- Ascending chart bars inside wallet -->
+  <rect x="164" y="256" width="28" height="58" rx="8" fill="#5eead4"/>
+  <rect x="210" y="228" width="28" height="86" rx="8" fill="#2dd4bf"/>
+  <rect x="256" y="198" width="28" height="116" rx="8" fill="#14b8a6"/>
+  <!-- Wallet clasp -->
+  <rect x="318" y="232" width="84" height="56" rx="18" fill="#0f172a" stroke="#2dd4bf" stroke-width="14"/>
+  <circle cx="354" cy="260" r="10" fill="#5eead4"/>
+</svg>
